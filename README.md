@@ -37,10 +37,10 @@ I'm currently learning and exploring software development, improving my skills t
 
 ## 📚 Currently Learning
 
-- Web Development
-- Programming Logic
-- Software Development Fundamentals
-- APIs and Integration
+- Web Development;
+- Programming Logic;
+- Software Development Fundamentals;
+- APIs and Integration.
 
 ---
 
